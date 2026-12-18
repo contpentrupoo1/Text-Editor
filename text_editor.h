@@ -70,3 +70,5 @@ void save_current_text(TextEditor *editor, const char *filename, char **text, in
 AVLnode *createtree(Piece piece);
 #endif // TEXT_EDITOR_H
 
+
+
