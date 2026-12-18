@@ -23,3 +23,4 @@ clean:
 		rm -rf test_artifacts/*/outputs
 
 .PHONY: all test test-perf debug clean
+
