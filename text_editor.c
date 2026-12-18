@@ -122,9 +122,9 @@ void save_current_text(TextEditor *editor, const char *filename,
                        char **text, int *global_cursor) {
   // TODO: Implement this function
 } 
-
+ 
 AVLnode *createtree(Piece piece)
-{
+{ 
   AVLnode *root = malloc(sizeof(*root));
   root->piece = piece;
   root->left = NULL;
